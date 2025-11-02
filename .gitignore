@@ -1,0 +1,17 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/API-Solution-GRP-14.slnx/config/applicationhost.config
+/.vs/API-Solution-GRP-14.slnx/FileContentIndex
+/.vs/slnx.sqlite
+/CodeAPIs/obj/Debug/net8.0
+/CodeAPIs/obj/Release/net8.0
+/CodeAPIs/obj
+/CoreAPIs/bin/Debug/net8.0
+/CoreAPIs/obj
+/.vs
+/CodeAPIs/wwwroot
+/CodeAPIs/Pages
+/Core-APIs/obj
+/Core-APIs/bin/Debug/net8.0
